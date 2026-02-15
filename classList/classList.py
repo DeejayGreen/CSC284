@@ -10,9 +10,9 @@ This program will be downloaded by class members of CSC284 and
 
 classList=[
 'Joel Moore'
-
+'Dayjean Green'
 ]
 
 print(f'\nClass List for CSC284 Spring 2026 ')
 for name in classList:
-    print(f' {Dayjean}')
+    print(f' {name}')
