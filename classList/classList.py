@@ -15,4 +15,4 @@ classList=[
 
 print(f'\nClass List for CSC284 Spring 2026 ')
 for name in classList:
-    print(f' {name}')
+    print(f' {Dayjean}')
